@@ -1,0 +1,25 @@
+/build/
+/CMakeCache.txt
+/CMakeFiles/
+/Makefile
+/build.ninja
+/*.ninja
+/*.swp
+/.cache
+compile_commands.json
+/build-debug/
+/build-release/
+
+# Compiled binaries
+*.out
+*.exe
+*.o
+*.obj
+*.so
+*.a
+*.dylib
+
+# Editor files
+.vscode/
+.vscode-codium/
+*.code-workspace
